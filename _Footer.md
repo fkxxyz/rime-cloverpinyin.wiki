@@ -1,1 +1,1 @@
-first footer!
+[home](/fkxxyz/rime-cloverpinyin/wiki/home) first footer!
