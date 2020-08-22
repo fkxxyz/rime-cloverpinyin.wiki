@@ -59,7 +59,11 @@ export LC_CTYPE="zh_CN.UTF-8"
 pacman -S fcitx-rime
 ```
 
-其他发行版请用相应的包管理器安装，详见 https://rime.im/download/
+其他发行版请用相应的包管理器安装，或编译安装 [fcitx-rime](https://github.com/fcitx/fcitx-rime)，详见 https://rime.im/download/
+
+另外别忘了 [rime-prelude](https://github.com/rime/rime-prelude) （archlinux会被依赖自动安装，别的发行版不一定）
+
+然后打开小企鹅的设置，添加“中州韻”到输入法列表里，别忘了进行其它的快捷键设置。
 
 #### 美观
 
@@ -119,7 +123,7 @@ pacman -S fcitx5-rime
 
 - https://github.com/rime/rime-prelude
 
-然后右键托盘图标点开配置，将“中州韻”加入列表即可。
+然后右键托盘图标点开配置，将“中州韻”加入列表即可，最后别忘了进行其它的快捷键设置。
 
 #### 美观
 
