@@ -1,7 +1,7 @@
 # 常见问题
 
 - [什么是用户资料夹](#什么是用户资料夹)
-- [发布页 clover.schema 和 clover.schema-build 的区别](#发布页 clover.schema 和 clover.schema-build 的区别)
+- [发布页 clover.schema 和 clover.schema-build 的区别](#发布页-clover.schema-和-clover.schema-build-的区别)
 - [如何更新](#如何更新)
 - [候选词个数](#候选词个数)
 - [模糊音设置](#模糊音设置)
