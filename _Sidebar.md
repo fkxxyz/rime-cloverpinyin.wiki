@@ -1,3 +1,8 @@
+# 安装说明
+
+- [在 Windows 下使用](/fkxxyz/rime-cloverpinyin/wiki/windows)
+- [在 Linux 下使用](/fkxxyz/rime-cloverpinyin/wiki/linux)
+
 # 常见问题
 
 - [什么是用户资料夹](/fkxxyz/rime-cloverpinyin/wiki/issues#什么是用户资料夹)
