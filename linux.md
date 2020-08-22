@@ -1,18 +1,28 @@
 # 在 Linux 下使用
 
-在 linux 下使用该输入方案，需要安装 rime，首先需要安装一个输入法平台，有三个选择 ibus、fcitx、fcitx5
+在 linux 下使用该输入方案，需要安装 rime，首先需要安装一个输入法平台，有三个选择 ibus、fcitx、fcitx5，我个人推荐最新一代的 fcitx5。
 
 下面分别介绍在这三个输入法平台的安装方法，任选其一即可，有些发行版默认安装好了某个輸入法平台，那么你可以在那基础上安装相应的 rime。
 
-## 安装 rime
+- [安装rime](#安装rime)
+- [基于ibus](#基于ibus)
+  
+- [基于fcitx](#基于fcitx)
+  
+- [基于fcitx5](#基于fcitx5)
+- [安装该输入法](#安装该输入法)
+  - [下载并解压](#下载并解压)
+  - [切换到该输入方案](#切换到该输入方案)
 
-### ibus
+## 安装rime
+
+### 基于ibus
 
 请参考 [ibus-rime安装和构建](https://github.com/rime/home/wiki/RimeWithIBus)
 
 然后，[安装该输入方案](#安装该输入方案)
 
-### fcitx
+### 基于fcitx
 
 引用自 [archwiki](https://wiki.archlinux.org/index.php/Fcitx_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87))
 
@@ -61,7 +71,7 @@ pacman -S fcitx-rime
 
 最后，[安装该输入方案](#安装该输入方案)
 
-### fcitx5
+### 基于fcitx5
 
 fcitx5 是继 fcitx 后的新一代输入法框架，在 fcitx 基础上改进了很多功能和体验。
 
@@ -70,7 +80,7 @@ fcitx5 是继 fcitx 后的新一代输入法框架，在 fcitx 基础上改进�
 在 archlinux 下：
 
 ```shell
-pacman -S fcitx5 fcitx5-qt fcitx5-gtk kcm-fcitx5
+pacman -S fcitx5 fcitx5-qt fcitx5-gtk fcitx5-configtool
 ```
 
 然后配置 fcitx5 的环境变量
@@ -86,7 +96,14 @@ export LANG="zh_CN.UTF-8"
 export LC_CTYPE="zh_CN.UTF-8"
 ```
 
-对于其他发行版，如果包管理器官方仓库不自带 fcitx5，那么需要编译安装，项目地址 https://github.com/fcitx/fcitx5 ，请自行搜索相关资料。
+对于其他发行版，如果包管理器官方仓库不自带 fcitx5，那么需要编译安装，项目地址
+
+- https://github.com/fcitx/fcitx5
+- https://github.com/fcitx/fcitx5-qt
+- https://github.com/fcitx/fcitx5-gtk
+- https://github.com/fcitx/fcitx5-configtool
+
+请自行搜索相关资料安装它们。
 
 安装和配置完成后，记得重新登录桌面使之生效。
 
@@ -98,7 +115,13 @@ export LC_CTYPE="zh_CN.UTF-8"
 pacman -S fcitx5-rime
 ```
 
-其他发行版可能需要编译安装，项目地址 https://github.com/fcitx/fcitx5-rime
+其他发行版可能需要编译安装，项目地址
+
+- https://github.com/fcitx/fcitx5-rime
+
+- https://github.com/rime/rime-prelude
+
+然后右键托盘图标点开配置，将“中州韻”加入列表即可。
 
 #### 美观
 
