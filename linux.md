@@ -20,6 +20,8 @@
 
 然后，[安装该输入方案](#安装该输入方案)
 
+---
+
 ### 基于fcitx
 
 引用自 [archwiki](https://wiki.archlinux.org/index.php/Fcitx_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87))
@@ -72,6 +74,8 @@ pacman -S fcitx-rime
 [原来 fcitx 也可以这么美 —— 对 fcitx 使用搜狗皮肤的改进](https://www.fkxxyz.com/d/ssfconv/)
 
 最后，[安装该输入方案](#安装该输入方案)
+
+---
 
 ### 基于fcitx5
 
